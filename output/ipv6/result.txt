@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-10-18 15:55:18,https://xykt-fix.github.io/Y77.m3u8
+2026-10-25 16:22:24,https://xykt-fix.github.io/Y77.m3u8
 
 📺央视频道,#genre#
 CCTV-9,https://xykt-fix.github.io/Y77.m3u8
@@ -18,7 +18,6 @@ CCTV-14,https://event.pull.hebtv.com/jishi/cp2.m3u8
 ☘️广东频道,#genre#
 
 ☘️北京频道,#genre#
-北京新闻,https://ls.qingting.fm/live/339/64k.m3u8
 
 ☘️上海频道,#genre#
 
@@ -38,12 +37,10 @@ Viutv,http://r.jdshipin.com/vSJvl
 无线新闻,http://php.jdshipin.com:8880/TVOD/iptv.php?id=tvbxw
 
 🎬电影频道,#genre#
-天映经典,https://10.fast.hidns.vip/163189/ccm/
-天映经典,https://cdn.qd.je/163189/ccm
-天映经典,https://cdn3.indevs.in/stream/live/ccm/
-天映经典,https://epg.pw/stream/cb817875cf26eb683af274dd8cdf7f559a71353d9565c32447c8d98894bc8095.ctv
-天映经典,https://cdn10.123.rr.kg/163189/ccm/
-天映经典,http://free.cnlive.club/channel/n7e49c99a.m3u8?q=111.170.171.148
+靖天映画,http://4gtv.cnlive.club/channel/n610faa83/index.m3u8?q=1782639885837
+靖天映画,http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv055
+靖天映画,https://tmxk.pp.ua/litv.php?token=tmxk&id=4gtv-4gtv055
+经典电影,https://goodiptv.club/douyu/6091425
 
 🎥咪咕直播,#genre#
 
@@ -52,8 +49,8 @@ Viutv,http://r.jdshipin.com/vSJvl
 足球频道,https://epg.pw/stream/c7df950876e6a1ceb8be74ee86f9f702cebbbae29f1d15124ef8f86fd43161cf.m3u8
 
 🪁动画频道,#genre#
-浙江少儿,http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
 浙江少儿,https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
+浙江少儿,http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
 七龙珠,https://live.ottiptv.cc/huya/11601966
 七龙珠,https://live.metshop.top/huya/11601966
 海绵宝宝,https://live.metshop.top/douyu/3949681
@@ -61,3 +58,4 @@ Viutv,http://r.jdshipin.com/vSJvl
 猫和老鼠,https://live.metshop.top/huya/11352879
 猫和老鼠,https://live.ottiptv.cc/huya/11352879
 经典动漫,https://www.goodiptv.club/yy/22777075
+漫画解说,https://www.goodiptv.club/douyu/5907076
